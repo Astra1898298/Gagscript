@@ -8,3 +8,8 @@ local Window = OrionLib:MakeWindow({Name = "Growagarden X",HidePremium = false,S
     
   end
 OrionLib:Init()
+OrionLib:MakeNotification({
+    Name = "ようこそ",
+    Content = "こんにちは！Growagarden Xへようこそ。",
+    Time = 5
+})
